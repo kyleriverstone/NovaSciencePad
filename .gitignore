@@ -1,0 +1,9 @@
+# General ignores
+*.pyc
+__pycache__/
+env/
+dist/
+*.log
+.DS_Store
+# Keep the instruction file but make it part of the ignore blocks to avoid accidental commits.
+AGENTS.md
